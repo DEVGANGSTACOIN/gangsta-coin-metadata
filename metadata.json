@@ -1,7 +1,32 @@
 {
   "name": "GANGSTA COIN",
   "symbol": "GANG",
-  "description": "Forjado nas ruas, respeitado no blockchain. GANGSTA COIN — poder e lealdade em forma de token.",
-  "image": "https://i.imgur.com/bd81jgV.jpeg"
+  "description": "Forged in the streets. Built on Solana. GANGSTA COIN is pure meme energy with real community power.",
+  "image": "https://i.imgur.com/bd81jgV.jpeg",
+  "external_url": "https://gangstacoin.xyz",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Meme"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Vibe",
+      "value": "Gangsta"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://i.imgur.com/bd81jgV.jpeg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image",
+    "creators": []
+  }
 }
 
